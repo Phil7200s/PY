@@ -1,0 +1,16 @@
+#print函数输出
+a=100
+b=50
+print(90)
+print(a)
+print(a*b)
+print(a+b)
+print("你好")
+print('你好')
+print('''nihao''')
+print("""nihao""")
+#不换行
+print(a,b,'你好')
+print('b')
+print(chr(97))
+print(ord('我'))
