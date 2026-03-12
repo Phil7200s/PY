@@ -8,3 +8,4 @@ dizhi="""fabeiufgLAKJ
     hdaid
 """
 print(dizhi)
+print(my_name)
